@@ -1,0 +1,778 @@
+777
+37.9570130 -1.1548484 bus_stop	Iglesia
+37.9570917 -1.1550414 bus_stop	Iglesia
+37.9579693 -1.1489120 bus_stop	Piscina Municipal
+37.9581120 -1.1181125 bus_stop	El Campesino
+37.9581268 -1.1180236 bus_stop	Campesino
+37.9587656 -1.1480214 bus_stop	Salabosque
+37.9590297 -1.1368922 bar	
+37.9593830 -1.1265094 bus_stop	Puente Alto
+37.9594085 -1.1264019 bus_stop	Puente Alto
+37.9597522 -1.1370085 bus_stop	Lavadero J N
+37.9598399 -1.1473277 bus_stop	Salabosque
+37.9598736 -1.1368604 bus_stop	Lavadero
+37.9606028 -1.1191537 bus_stop	Meana
+37.9606636 -1.1193520 bus_stop	La Meana
+37.9611930 -1.0971903 bus_stop	Carpintería Metálica
+37.9612792 -1.0971903 bus_stop	Cervecería
+37.9617075 -1.1457015 bus_stop	Pedro Arqués
+37.9617443 -1.1274733 bus_stop	Casino
+37.9617707 -1.1273365 bus_stop	Casino
+37.9618880 -1.1150714 bar	Bar Culturas
+37.9621528 -1.1376830 bus_stop	Tanatorio Arco Iris
+37.9623490 -1.1375888 bus_stop	Tanatorio Arco Iris
+37.9624427 -1.1448859 bus_stop	Pedro Arqués
+37.9628440 -1.1200206 bus_stop	La Iglesia
+37.9628594 -1.1199032 bus_stop	Iglesia
+37.9630867 -1.1017917 bus_stop	Carril de Los Garres 1
+37.9631446 -1.1015427 bus_stop	Carril de Los Garres
+37.9640287 -1.1281988 bus_stop	La Farmacia
+37.9640551 -1.1280620 bus_stop	Farmacia
+37.9643508 -1.1431910 bus_stop	Las Barracas
+37.9643841 -1.1312334 bar	Cantina
+37.9645546 -1.1382087 bus_stop	Duplex
+37.9647304 -1.1380668 bus_stop	Royal Place
+37.9653617 -1.1425848 bus_stop	Las Barracas
+37.9654456 -1.1208416 bus_stop	Barrio del Progreso
+37.9654681 -1.1207399 bus_stop	Barrio del Progreso
+37.9657512 -1.1045865 bus_stop	Duplex
+37.9658060 -1.1045038 bus_stop	Duplex
+37.9659588 -1.1620751 bus_stop	Rurru
+37.9660075 -1.1621002 bus_stop	Rurru
+37.9663008 -1.1288184 bus_stop	Los Pajaros
+37.9664147 -1.0949579 bus_stop	El Puente
+37.9664615 -1.1287218 bus_stop	Los Pajaros
+37.9665331 -1.0949526 bus_stop	El Puente
+37.9665815 -1.1386241 bus_stop	Yesera
+37.9666419 -1.1603300 bus_stop	Las Casicas
+37.9667074 -1.1603880 bus_stop	Las Casicas
+37.9671490 -1.1386295 bus_stop	Yesera
+37.9672857 -1.1406496 bus_stop	Guillamones
+37.9673024 -1.1062896 bus_stop	Farmacia
+37.9673748 -1.1408414 bus_stop	Guillamones
+37.9676992 -1.1580233 bus_stop	Pedriñanes
+37.9677336 -1.1067154 bus_stop	Centro Social Cordillera
+37.9677985 -1.1580652 bus_stop	Pedriñanes
+37.9679275 -1.1552552 bus_stop	Estanco
+37.9679888 -1.1552717 bus_stop	Estanco
+37.9686273 -1.1390416 bus_stop	Alias
+37.9687554 -1.1214716 bus_stop	Huerto Alix
+37.9688183 -1.1324522 bus_stop	Paseo Florencia I
+37.9690639 -1.1213238 bus_stop	Huerto Alix
+37.9690803 -1.0972800 bus_stop	Las Olivas
+37.9692045 -1.1305007 bus_stop	Paseo Florencia II
+37.9694232 -1.0972051 bus_stop	Las Olivas
+37.9695389 -1.1269758 bus_stop	Mesa del Castillo
+37.9696723 -1.1276060 cafe	Cafetería Tuenty
+37.9696953 -1.1512963 bus_stop	La Barraca
+37.9697268 -1.1385503 bus_stop	Alias
+37.9697523 -1.1513610 bus_stop	La Barraca
+37.9697767 -1.1279349 bus_stop	Mesa del Castillo
+37.9700655 -1.1204764 bus_stop	Carril Huerto Alix Nº 6
+37.9701035 -1.1204197 bus_stop	Carril Huerto Alix Nº 3
+37.9702268 -1.1338467 cafe	Bajo cero
+37.9702920 -1.1254837 bus_stop	P. Jose Marin Serna
+37.9703157 -1.1346575 pub	Cervemur
+37.9703259 -1.1338803 bar	Trigo Sur
+37.9703550 -1.1320948 bar	Azahar
+37.9703989 -1.1148481 bus_stop	Carril Huerto Alix Nº 78
+37.9704534 -1.1344710 bus_stop	Carril de la Condesa II
+37.9704600 -1.1147125 bus_stop	Carril Huerto Alix Nº 27
+37.9704842 -1.1095918 bus_stop	Carril Huerto Alix Nº 112
+37.9704935 -1.1339311 bar	La Ronda
+37.9705349 -1.1096999 bus_stop	Carril Huerto Alix Nº 59
+37.9709459 -1.1247307 bus_stop	Calle Morera
+37.9712182 -1.1374885 bus_stop	San Pío X
+37.9713223 -1.1487864 bus_stop	Casas Nuevas
+37.9713244 -1.1283343 bus_stop	Cruce Ctra. Patiño
+37.9713275 -1.1221484 bus_stop	Santiago el Mayor, 50
+37.9713744 -1.1488343 bus_stop	Casas Nuevas
+37.9713878 -1.1279091 bus_stop	Cruce Ctra. Patiño
+37.9716982 -1.1371285 bar	Huerta Mar
+37.9717441 -1.1222430 bus_stop	Santiago el Mayor, 13
+37.9718169 -1.1367964 bus_stop	San Pío X
+37.9721331 -1.0996428 bus_stop	El Horno
+37.9721677 -1.0999056 bus_stop	El Horno
+37.9721839 -1.1326794 bus_stop	Polideportivo Santiago el Mayor
+37.9722399 -1.1344225 bus_stop	Carril de la Condesa
+37.9723635 -1.1359851 bus_stop	Iglesia
+37.9725046 -1.1364551 pub	Nito's
+37.9725596 -1.0966861 bus_stop	Arnaus
+37.9726070 -1.1346455 bus_stop	Carril de la Condesa
+37.9726509 -1.0966913 bus_stop	Arnaus
+37.9733207 -1.1010451 bus_stop	Placido
+37.9734293 -1.1010000 bus_stop	Placido
+37.9734356 -1.1355792 bus_stop	Innovadora
+37.9734791 -1.1609200 bus_stop	Jorge López
+37.9735751 -1.1358184 square	
+37.9735952 -1.1465646 bus_stop	Muebles Madrid
+37.9736069 -1.1467410 bus_stop	Muebles Madrid
+37.9736512 -1.1609975 bus_stop	Jorge López
+37.9738319 -1.1350407 bus_stop	Colonia San Esteban
+37.9741307 -1.1544522 bus_stop	Camino de Funes
+37.9741674 -1.1232464 bus_stop	La Vía
+37.9742359 -1.1231227 bus_stop	La Vía
+37.9743045 -1.1545040 bus_stop	Camino de Funes
+37.9747511 -1.1482829 bus_stop	Casas del Parra
+37.9748094 -1.1442579 bus_stop	Panasa
+37.9748629 -1.1442904 bus_stop	Panasa
+37.9749065 -1.1483060 bus_stop	Casas del Parra
+37.9749093 -1.1314484 square	Plaza Industria
+37.9749897 -1.1456637 bus_stop	Farmacia
+37.9750475 -1.1313101 bus_stop	Estación de Ferrocarril
+37.9750587 -1.1285332 bus_stop	Pintor Pedro Flores, 3
+37.9751414 -1.1276002 bus_stop	Pintor Pedro Flores, 8
+37.9753313 -1.1439655 bus_stop	Chirrete
+37.9753622 -1.1421706 bus_stop	Iglesia
+37.9754200 -1.1565887 bus_stop	Fernando Santos
+37.9754272 -1.1242782 bus_stop	Pintor Pedro Flores, 32
+37.9754283 -1.1338400 bus_stop	El Rollo, Ctra. de El Palmar
+37.9754471 -1.1229328 bus_stop	Pintor Almela Costa
+37.9754482 -1.1194473 bus_stop	Centro Salud Infante
+37.9754765 -1.1172319 bus_stop	Esquina Centro Social Infante
+37.9755222 -1.1254918 bus_stop	Pintor Pedro Flores, 15
+37.9755323 -1.1229494 bus_stop	Pintor Almela Costa
+37.9755632 -1.1401417 bus_stop	La Purisima
+37.9756377 -1.1194971 bus_stop	Centro Salud Infante
+37.9756424 -1.1174380 bus_stop	Esquina Centro Social Infante
+37.9756736 -1.1402423 bus_stop	La Purísima
+37.9757562 -1.1381135 bus_stop	Bloques Manzanera
+37.9758696 -1.1327242 bus_stop	Avenida de Perea
+37.9759556 -1.1031124 bus_stop	El Pollo
+37.9759870 -1.1358550 bus_stop	El Rollo, Avda. Ciudad de Almería
+37.9761154 -1.1209226 bus_stop	Pabellón Infante
+37.9761758 -1.1031286 bus_stop	El Pollo
+37.9761906 -1.1281979 pub	La Cantona del Carmen
+37.9761958 -1.1331628 square	Plaza Ingeniero Juan de la Cierva
+37.9762177 -1.1207633 bus_stop	Pío Baroja
+37.9762857 -1.1039986 cafe	Paraíso
+37.9763967 -1.1573448 bus_stop	Los Isidros
+37.9764517 -1.1277452 pub	Quinto Nivel
+37.9766094 -1.1245353 bus_stop	Casas Baratas
+37.9766700 -1.1325649 bus_stop	Floridablanca, 57
+37.9766869 -1.1296827 bar	Pepe de los jamones
+37.9767038 -1.1198336 bus_stop	Hospital San Carlos - Monte Carmelo
+37.9767193 -1.1193387 bus_stop	Monte Carmelo
+37.9769152 -1.1295930 bus_stop	Muebles La Fábrica
+37.9770607 -1.1324307 bus_stop	Floridablanca Nº 54
+37.9771341 -1.1252290 bus_stop	Torre de Romo, 41
+37.9771550 -1.1187132 cafe	Miriamar
+37.9772401 -1.1186964 cafe	Cafe Bar Thisis
+37.9774562 -1.1134099 bus_stop	Ciudad de la Justicia
+37.9775749 -1.1224287 bus_stop	Colegio Mariano Aroca
+37.9777552 -1.1052516 bus_stop	Iglesia
+37.9777753 -1.1172485 bus_stop	Vicente Alexandre
+37.9778926 -1.1045759 cafe	Bangles
+37.9779391 -1.1321792 square	Plaza de la Formalidad
+37.9779673 -1.1585582 bus_stop	Los Morenos
+37.9779931 -1.1269698 bus_stop	Torre de Romo, 26
+37.9780454 -1.1053418 bus_stop	Iglesia
+37.9781019 -1.1270033 bus_stop	Torre de Romo, 25
+37.9781051 -1.1261925 square	Plaza Rosalía de Castro
+37.9782552 -1.1056434 cafe	Panadería Isabel
+37.9784574 -1.1181115 square	Plaza de la Enseñanza
+37.9785524 -1.1311213 bus_stop	Espinosa
+37.9785605 -1.1175804 bus_stop	Vicente Aleixandre, 4
+37.9785662 -1.1194834 bus_stop	Carmen Conde
+37.9785718 -1.1211003 bus_stop	San Carlos Nº5
+37.9786227 -1.1209432 bus_stop	San Carlos Nº5
+37.9787056 -1.1093025 bus_stop	Avenida de la Justicia, 18
+37.9789116 -1.1169603 bus_stop	Alberto Sevilla
+37.9790804 -1.1332065 cafe	Pa ti Pa mi
+37.9790961 -1.1147089 bus_stop	Alberto Sevilla Centro Educación
+37.9791180 -1.1221894 bar	Chaké
+37.9791617 -1.1150911 bus_stop	Alberto Sevilla Centro Educacion
+37.9791737 -1.1138481 bus_stop	Esquina Ciudad de la Justicia
+37.9792811 -1.1305766 square	Plaza González Conde
+37.9792941 -1.1063180 bus_stop	Pescaderia
+37.9793340 -1.1062337 bus_stop	Pescaderia
+37.9793926 -1.1234580 square	Plaza de la Constitución
+37.9794105 -1.1287869 bus_stop	Torre de Romo, 5
+37.9794162 -1.1288804 bus_stop	Torre de Romo, 2
+37.9797483 -1.1530220 bus_stop	La Cola
+37.9798182 -1.1071955 bus_stop	La Curruca
+37.9798568 -1.1606838 bus_stop	El Gilo
+37.9799483 -1.1289217 cafe	Confitería Roses
+37.9799571 -1.1061752 bus_stop	Avenida Región Murciana, 23
+37.9802838 -1.1044586 bus_stop	Curva Marin
+37.9803251 -1.1273434 bus_stop	Princesa
+37.9803628 -1.1511206 bus_stop	Morales
+37.9803778 -1.1185509 bus_stop	Instituto
+37.9804056 -1.1304998 bus_stop	Alameda de Colón, 11
+37.9804208 -1.1304074 bus_stop	Alameda de Colón (Jardín)
+37.9804470 -1.1213037 bus_stop	Pío Baroja (Párraga)
+37.9804920 -1.1254281 bus_stop	Avenida Infante Juan Manuel I
+37.9805062 -1.1215015 bus_stop	Pío Baroja (Párraga)
+37.9805850 -1.1042601 bus_stop	Curva Marin
+37.9806389 -1.1153832 bus_stop	Bomberos
+37.9806914 -1.1217838 bus_stop	Avenida Infante Juan Manuel II
+37.9807440 -1.1533074 bus_stop	Los cerezos
+37.9807718 -1.1298180 bus_stop	Jardín Floridablanca 3
+37.9808533 -1.1338278 square	Plaza de la Ciencia y el Agua
+37.9808893 -1.1269744 square	Plaza de los Voluntarios
+37.9811154 -1.1138319 bus_stop	Eroski
+37.9811557 -1.1206698 bus_stop	Puente del Hospital
+37.9812689 -1.1400337 bus_stop	Maristas
+37.9812859 -1.1210486 bus_stop	Puente del Hospital
+37.9812894 -1.1141997 bus_stop	Eroski Infante
+37.9813389 -1.1400515 bus_stop	Maristas
+37.9815708 -1.1423000 bus_stop	Cuatro Piedras
+37.9816202 -1.1543547 bus_stop	Triquilin
+37.9816782 -1.1238321 bus_stop	Palacio de Justicia
+37.9816892 -1.1484686 bus_stop	Juan Cerezo
+37.9817119 -1.1012426 bus_stop	Juan Llor
+37.9817458 -1.1311417 bus_stop	Plaza Camachos
+37.9818017 -1.1013298 bus_stop	Juan Llor
+37.9818064 -1.1296596 bus_stop	Hdez. del Águila Nº21
+37.9818149 -1.1431009 bus_stop	Cuatro Piedras
+37.9818557 -1.1239990 bus_stop	Palacio de Justicia
+37.9818835 -1.1210649 bus_stop	Hospital Reina Sofía (Frente)
+37.9819101 -1.1262947 bus_stop	Plaza Cruz Roja
+37.9819202 -1.1364663 bus_stop	Conservatorio
+37.9819569 -1.1128458 bus_stop	Carrefour Infante
+37.9819604 -1.1365516 bus_stop	Conservatorio
+37.9819828 -1.1262911 bus_stop	Plaza Cruz Roja Impar
+37.9819856 -1.1210758 bus_stop	Hospital Reina Sofía
+37.9821046 -1.1093584 bus_stop	Ciudad del Transporte
+37.9821080 -1.1619595 bus_stop	Los Chavos
+37.9821635 -1.1260328 bus_stop	Plaza Cruz Roja
+37.9821713 -1.1455077 pub	Bar Luky
+37.9822055 -1.1129582 bus_stop	Carrefour Infante
+37.9824148 -1.1182297 bus_stop	Jorge Palacios
+37.9825029 -1.1319016 cafe	
+37.9825782 -1.1284400 bus_stop	Glorieta de España (Teniente Flomesta Nº3)
+37.9827261 -1.1181070 bus_stop	Antonio Torrecillas, 2
+37.9827322 -1.1469026 bus_stop	La Esparza
+37.9827549 -1.1150316 bus_stop	Puente de Vistabella
+37.9827585 -1.1273331 pub	Morata
+37.9828292 -1.1165627 bus_stop	Marin Fuentes
+37.9828905 -1.0948160 bus_stop	La Azacaya
+37.9829677 -1.0948375 bus_stop	La Azacaya
+37.9830186 -1.1220398 bus_stop	Centro Hemodonación
+37.9830865 -1.1307339 bus_stop	Glorieta de España
+37.9830919 -1.1558835 bus_stop	Los Díaz
+37.9831930 -1.1348093 bus_stop	Malecón
+37.9832116 -1.1303684 square	Glorieta de España
+37.9832805 -1.1267303 square	Plaza Ceballos
+37.9833144 -1.1176282 square	Plaza de los Patos
+37.9833740 -1.1351227 bus_stop	Plano de San Francisco
+37.9834199 -1.1264535 pub	El Colmado
+37.9834333 -1.1339398 bus_stop	Verónicas
+37.9834983 -1.1332877 bus_stop	Palacio Almudí
+37.9834997 -1.1143368 bus_stop	Auditorio Víctor Villegas
+37.9835394 -1.1267870 bus_stop	Arco de San Juan
+37.9835898 -1.1257014 square	Plaza Cristo del Rescate
+37.9835900 -1.1567175 bar	Los Pájaros Ateneo Huertano
+37.9835955 -1.1254465 bar	El bosque animado
+37.9837399 -1.1544792 bus_stop	Los Pepines
+37.9837523 -1.1147621 bus_stop	Auditorio Víctor Villegas
+37.9837742 -1.1188392 bus_stop	Luis Fontes Pagan, 6
+37.9838424 -1.1279649 cafe	Cafélab
+37.9839340 -1.1374004 bus_stop	Juan de la Cierva Nº6
+37.9839643 -1.1372578 bus_stop	Calle Juan de la Cierva Nº5
+37.9839800 -1.1526973 bus_stop	Guillamones
+37.9840046 -1.1349593 bus_stop	Plaza San Julián
+37.9840047 -1.1268053 pub	purotapa
+37.9840134 -1.1278660 square	Plaza de los Apóstoles
+37.9840171 -1.1300281 cafe	Santagloria
+37.9840290 -1.1317100 bus_stop	Gran Vía, 6
+37.9840630 -1.1253204 bar	El Perro Azul
+37.9841006 -1.1295104 cafe	Valor
+37.9841383 -1.1171038 bus_stop	Luis Fontes Pagan, 16
+37.9842150 -1.1214973 bus_stop	Seminario Diocesano
+37.9842768 -1.1186320 bus_stop	Antonio Torrecillas, 12
+37.9843259 -1.1254097 bar	Impasse
+37.9843364 -1.1308310 pub	La Bien Pagá
+37.9844121 -1.1270889 cafe	Río
+37.9844251 -1.1337318 bus_stop	San Pedro
+37.9845306 -1.1347260 square	Plaza de San Julián
+37.9845462 -1.1507952 bus_stop	Carril de los ChornosF
+37.9845523 -1.1465318 bus_stop	Herrería
+37.9846050 -1.1394221 square	Plaza Sardinero Ángel García Bañón
+37.9846433 -1.1331302 square	Plaza de las Flores
+37.9846612 -1.1336756 pub	Picoesquina Café Bar
+37.9846627 -1.1198373 bus_stop	La Fama Nº 3 (Consejería Politica Social)
+37.9846642 -1.1358895 bar	Bar Oriente
+37.9846645 -1.1197102 bus_stop	La Fama Nº 3 (Consejería Politica Social)
+37.9846658 -1.1251123 pub	
+37.9846863 -1.1335847 pub	BAR PK2
+37.9847287 -1.1272622 bus_stop	Plaza Cetina
+37.9847403 -1.1329630 bar	Parlamento Andaluz
+37.9847747 -1.1274630 cafe	Café de Ficciones
+37.9847921 -1.1366700 bus_stop	San Antolín
+37.9847978 -1.1286944 bar	Torombolo
+37.9848045 -1.1279726 bar	Bar Keki
+37.9848203 -1.1230132 bus_stop	Plaza de Toros
+37.9848268 -1.1329329 pub	El Secreto
+37.9848355 -1.1334102 pub	El Huésped
+37.9848404 -1.1328390 pub	Fenix
+37.9848656 -1.1366860 bus_stop	San Antolín
+37.9848781 -1.1289186 bar	Jamonería - Degustación Quique Portillo
+37.9849477 -1.1334842 pub	Pepico del Tío Ginés
+37.9849517 -1.1216649 bus_stop	Jefatura de Tráfico
+37.9849716 -1.1333843 pub	Pepico del Tío Ginés
+37.9850151 -1.1340039 pub	Pastelería Zaher
+37.9850482 -1.1330581 bar	La Casa Lonja
+37.9850971 -1.1253344 bar	Corrental Andaluz
+37.9852231 -1.1277158 square	Plaza Cetina
+37.9852967 -1.1272017 cafe	Origen
+37.9853122 -1.1396353 bus_stop	Estacion de Autobuses de Murcia
+37.9853286 -1.1252505 bar	Foster's Club
+37.9853506 -1.1270466 bar	Trébol
+37.9853650 -1.1396467 bus_stop	Estacion de Autobuses de Murcia
+37.9853915 -1.1390304 bus_stop	Estacion de Autobuses de Murcia
+37.9854179 -1.1393000 bus_stop	Estacion de Autobuses de Murcia
+37.9854200 -1.1396587 bus_stop	Estacion de Autobuses de Murcia
+37.9854210 -1.1369187 square	Plaza de San Ginés
+37.9854430 -1.1390415 bus_stop	Estacion de Autobuses de Murcia
+37.9854439 -1.1247716 pub	La Isla
+37.9854483 -1.1262007 bar	Tropical
+37.9854491 -1.1479824 bus_stop	Meseguer
+37.9854535 -1.1278849 bar	Fitzpatricks Irish Pub
+37.9854731 -1.1396702 bus_stop	Estacion de Autobuses de Murcia
+37.9854809 -1.1393146 bus_stop	Estacion de Autobuses de Murcia
+37.9854865 -1.1261080 bar	Makura
+37.9854990 -1.1390536 bus_stop	Estacion de Autobuses de Murcia
+37.9855220 -1.1260461 bar	La Troya
+37.9855351 -1.1396836 bus_stop	Estacion de Autobuses de Murcia
+37.9855470 -1.1393307 bus_stop	Estacion de Autobuses de Murcia
+37.9855514 -1.1390649 bus_stop	Estacion de Autobuses de Murcia
+37.9855913 -1.1396958 bus_stop	Estacion de Autobuses de Murcia
+37.9856053 -1.1296328 bar	minibar
+37.9856056 -1.1390766 bus_stop	Estacion de Autobuses de Murcia
+37.9856105 -1.1393461 bus_stop	Estacion de Autobuses de Murcia
+37.9856276 -1.1257575 bar	El Refugio
+37.9856449 -1.1397074 bus_stop	Estacion de Autobuses de Murcia
+37.9856563 -1.1260704 bar	El Albergue
+37.9856566 -1.1390876 bus_stop	Estacion de Autobuses de Murcia
+37.9856741 -1.1393616 bus_stop	Estacion de Autobuses de Murcia
+37.9856842 -1.1231046 bus_stop	Nuevos Juzgados
+37.9856986 -1.1397191 bus_stop	Estacion de Autobuses de Murcia
+37.9857087 -1.1299379 cafe	Caffeto Bar
+37.9857128 -1.1390997 bus_stop	Estacion de Autobuses de Murcia
+37.9857409 -1.1393779 bus_stop	Estacion de Autobuses de Murcia
+37.9857427 -1.1347164 square	Plaza San Nicolás
+37.9857478 -1.1379027 bus_stop	San Andrés (Farmacia)
+37.9857522 -1.1397307 bus_stop	Estacion de Autobuses de Murcia
+37.9857576 -1.1248148 cafe	Socolá
+37.9857625 -1.1286143 cafe	Cafetería El Sur
+37.9857689 -1.1391118 bus_stop	Estacion de Autobuses de Murcia
+37.9857836 -1.1201897 bus_stop	Biblioteca La Fama
+37.9858005 -1.1397412 bus_stop	Estacion de Autobuses de Murcia
+37.9858060 -1.1393937 bus_stop	Estacion de Autobuses de Murcia
+37.9858227 -1.1391234 bus_stop	Estacion de Autobuses de Murcia
+37.9858360 -1.1255064 pub	Temperatura Ambiente
+37.9858506 -1.1244712 cafe	Itaca
+37.9858598 -1.1291973 bar	Drexco
+37.9858639 -1.1397506 bus_stop	Estacion de Autobuses de Murcia
+37.9858766 -1.1391350 bus_stop	Estacion de Autobuses de Murcia
+37.9859178 -1.1397439 bus_stop	Estacion de Autobuses de Murcia
+37.9859225 -1.1253757 pub	Shooter Lab
+37.9859326 -1.1391538 bus_stop	Estacion de Autobuses de Murcia
+37.9859675 -1.1397184 bus_stop	Estacion de Autobuses de Murcia
+37.9859917 -1.1391884 bus_stop	Estacion de Autobuses de Murcia
+37.9860161 -1.1396701 bus_stop	Estacion de Autobuses de Murcia
+37.9860254 -1.1272518 cafe	Café del Sol
+37.9860320 -1.1228102 bus_stop	Nuevos Juzgados
+37.9860353 -1.1392426 bus_stop	Estacion de Autobuses de Murcia
+37.9860489 -1.1396111 bus_stop	Estacion de Autobuses de Murcia
+37.9860626 -1.1280569 bar	la barra de la chulla
+37.9860704 -1.1321947 bus_stop	Santa Isabel
+37.9861096 -1.1250436 pub	Bar ocio
+37.9862304 -1.1379110 bus_stop	Plaza San Agustín
+37.9862452 -1.1348679 square	Plaza Mayor
+37.9862610 -1.1294183 cafe	Bombon Boss
+37.9863832 -1.1249486 pub	La boca del lobo
+37.9863880 -1.1156634 bus_stop	Avenida Primero de Mayo Bloque 15
+37.9864105 -1.1403125 square	
+37.9864914 -1.1314316 bar	Mesón de Jesús
+37.9864983 -1.1320896 bus_stop	Santa Isabel
+37.9865123 -1.1304185 bar	Parlamento Andaluz
+37.9865657 -1.1153753 bus_stop	Avenida Primero de Mayo, 13
+37.9867930 -1.1392120 bus_stop	Doctor Quesada
+37.9868057 -1.1198371 bus_stop	La Fama Nº 11 (Colegio Divino Maestro)
+37.9868669 -1.1199604 bus_stop	Colegio Divino Maestro
+37.9868733 -1.1333655 cafe	La Cookilería
+37.9868778 -1.1246406 pub	plan 9
+37.9869158 -1.1301248 cafe	Café del Arco
+37.9869399 -1.1241916 bus_stop	Obispo Frutos
+37.9869460 -1.1290947 bar	Martínez
+37.9869561 -1.1291825 cafe	Yaiza
+37.9869682 -1.1401750 bus_stop	Ambulatorio San Andrés
+37.9869987 -1.1278424 bar	Exxquisito
+37.9870100 -1.1344793 cafe	Cafeteo
+37.9870119 -1.1345512 cafe	Nukka Gastro Beer
+37.9870462 -1.1288884 bar	Cervecería La Sureña
+37.9870474 -1.1280661 bar	BeerShooter
+37.9870580 -1.1357037 bus_stop	Santa Teresa
+37.9871011 -1.1286485 cafe	Manolo Bakes
+37.9871811 -1.1282706 cafe	Dolce & Caffé 24 horas
+37.9872879 -1.1281849 cafe	Picadilly Coffee
+37.9873035 -1.1324970 bus_stop	Marcos Redondo
+37.9873634 -1.1247146 pub	Woodstock rock bar
+37.9873944 -1.1187480 bus_stop	Pablo VI
+37.9874819 -1.1284210 bar	Piscis Musical Club
+37.9875020 -1.1343202 square	Plaza Cristo de la Misericordia
+37.9875044 -1.1216086 bus_stop	Calle Melilla
+37.9875245 -1.1273787 bus_stop	La Merced
+37.9875255 -1.1187561 bus_stop	Pablo VI
+37.9876584 -1.1279785 bar	Caravijo
+37.9876870 -1.1216321 bus_stop	Santa Rita
+37.9876960 -1.1337848 square	Plaza de San Miguel
+37.9877680 -1.1278012 bar	La Rockera
+37.9878319 -1.1276797 bar	La Rue
+37.9878890 -1.1346127 pub	Bar Kenedy
+37.9879018 -1.1319284 cafe	Starbucks
+37.9879183 -1.1596463 bus_stop	La Barca
+37.9879200 -1.1199076 bus_stop	La Fama Nº 36 (Consejería Educación)
+37.9879365 -1.1294896 bar	El rincón de Las Anas
+37.9879462 -1.1294322 bar	La cueva de la cerveza
+37.9879545 -1.1278036 pub	Parabarap
+37.9879977 -1.1596224 bus_stop	La Barca
+37.9880017 -1.1234663 bus_stop	Javier Paulino
+37.9880202 -1.1557551 bus_stop	Carril Los Penchos
+37.9880289 -1.1299911 bar	Café Bar Gran Vía
+37.9880371 -1.1419666 cafe	
+37.9880443 -1.1278329 bar	Los Pintxos de Lucía
+37.9881058 -1.1399175 bus_stop	Jardín de la Seda / C. Olma
+37.9881358 -1.1300005 bar	Terraza de Pedro
+37.9881506 -1.1349246 bar	Todo Passa
+37.9881777 -1.1375564 bus_stop	Plaza de las Agustinas
+37.9881964 -1.1322496 bus_stop	Cortefiel
+37.9882038 -1.1368714 bus_stop	Acisclo Díaz
+37.9882134 -1.1268544 bar	Menos Cuarto
+37.9882193 -1.1554004 bus_stop	Carril Los Penchos
+37.9882384 -1.1515380 bus_stop	Molino del Amor
+37.9882625 -1.1200524 bus_stop	Consejería de Educación
+37.9882754 -1.1272208 cafe	Mattina
+37.9882935 -1.1496636 bus_stop	La Albatalia
+37.9883080 -1.1624283 bus_stop	Muebles Jover
+37.9883148 -1.1277885 bar	Badulake
+37.9883215 -1.1514595 bus_stop	Molino del Amor
+37.9883255 -1.1493760 bus_stop	La Albatalia
+37.9883538 -1.1282752 pub	Kotäo
+37.9884044 -1.1534227 bus_stop	Puente Atajo
+37.9884116 -1.1295334 cafe	Café Moderno
+37.9884238 -1.1624555 bus_stop	Muebles Jover
+37.9885164 -1.1264523 pub	trocadero
+37.9885298 -1.1537591 bus_stop	Puente Atajo
+37.9885347 -1.1161313 bus_stop	Avenida Primero de Mayo Bloque 12
+37.9885381 -1.1249480 bus_stop	Universidad
+37.9885881 -1.1259518 bar	Maraña
+37.9886290 -1.1384205 cafe	Cafe de Alba
+37.9887031 -1.1320887 bus_stop	Antiguo Galerías
+37.9889768 -1.1265566 pub	Republika
+37.9890002 -1.1275411 bar	Una calle de París
+37.9890668 -1.1260761 pub	La Puerta Falsa
+37.9891268 -1.1390293 bus_stop	Jardín de la Seda
+37.9891848 -1.1464300 bus_stop	Helados Chupol
+37.9892202 -1.1155760 bus_stop	Colegio Jesuitinas
+37.9892354 -1.1389959 bus_stop	Jardín de la Seda
+37.9892500 -1.1272258 bus_stop	Puerta Nueva
+37.9892573 -1.1459250 bus_stop	Helados Chupol
+37.9893400 -1.1322598 bus_stop	Plaza Fuensanta, 2
+37.9893969 -1.1231589 cafe	Tomás
+37.9894175 -1.1242655 bus_stop	Avenida Antonete Gálvez
+37.9894311 -1.1121002 bus_stop	Asilo de Ancianos
+37.9894473 -1.1116182 bus_stop	Asilo de Ancianos
+37.9895089 -1.1306329 bus_stop	Jaime I
+37.9895513 -1.1166562 bus_stop	Hotel Nelva
+37.9895860 -1.1419621 bus_stop	Carretera de La Ñora
+37.9897055 -1.1287031 bus_stop	Centrofama
+37.9897224 -1.1269040 bus_stop	Tapia Sanz
+37.9898247 -1.1366113 cafe	Terraza La Pólvora
+37.9898488 -1.1280785 pub	Arrow
+37.9899426 -1.1343430 bar	La Negra
+37.9899612 -1.1181849 bus_stop	Avenida Primero de Mayo, 6
+37.9899788 -1.1385296 bus_stop	Isaac Albeniz (Impar)
+37.9900348 -1.1277889 pub	Boutique
+37.9900780 -1.1385870 bus_stop	Isaac Albeniz
+37.9902019 -1.1408047 bus_stop	Carretera de La Ñora
+37.9902344 -1.1320561 cafe	Paradise Coffee
+37.9902627 -1.1250950 bar	La Famosa
+37.9904369 -1.1365278 square	
+37.9905086 -1.1314741 bus_stop	Avenida Constitución, 5
+37.9905316 -1.1313130 bus_stop	Avenida Constitución, 8
+37.9905661 -1.1208863 bus_stop	Gasolinera Atalayas
+37.9905748 -1.1300494 bar	El Capricho
+37.9905815 -1.1169201 bus_stop	Carretera de Alicante
+37.9906338 -1.1567242 bus_stop	Camino Hondo
+37.9906626 -1.1092751 bus_stop	Paquele
+37.9907064 -1.1199667 bar	Tapa & Brasa
+37.9907350 -1.1093335 bus_stop	Paquele
+37.9908016 -1.1310369 cafe	Pan Moreno - Panadería, pastelería, cafetería
+37.9908604 -1.1207874 bus_stop	Gasolinera Atalayas
+37.9908664 -1.1340287 bar	La esquina de las flores
+37.9908795 -1.1288724 bar	Talula
+37.9908875 -1.1580117 bus_stop	Camino de los Penchos, 53
+37.9910617 -1.1362569 bar	Café Bar Albéniz
+37.9912971 -1.1301905 bar	Tasty Poke
+37.9913544 -1.1240703 bus_stop	Ronda de Levante - Bloques de Ayuso
+37.9913681 -1.1341867 bus_stop	Primo de Rivera, 19
+37.9914040 -1.1410419 bus_stop	San Antón, 29
+37.9914708 -1.1408539 bus_stop	San Antón 24
+37.9914919 -1.1332667 cafe	Verdementa
+37.9915664 -1.1367311 bus_stop	Ronda Norte, 3
+37.9915877 -1.1342471 bus_stop	Primo de Rivera, 12
+37.9916013 -1.1280273 bar	Café Manrique N3xus
+37.9916199 -1.1299744 bus_stop	Plaza Circular, 2
+37.9916457 -1.1311720 bus_stop	Cajamurcia
+37.9917565 -1.1366093 bus_stop	Ronda Norte, 4
+37.9917745 -1.1246556 bus_stop	Bloques de Ayuso
+37.9917983 -1.1264837 bus_stop	Plaza Juan XXIII
+37.9918613 -1.1277783 cafe	Pan I Café
+37.9918795 -1.1328716 bus_stop	Cárcel Vieja
+37.9918936 -1.1317479 bus_stop	Cárcel Vieja Frente
+37.9919615 -1.1182639 bus_stop	Carretera de Alicante
+37.9919631 -1.1301585 cafe	Kiosco La Redonda
+37.9919793 -1.1063227 bus_stop	La Parra
+37.9920104 -1.1371357 pub	Taberna Teodoro
+37.9920245 -1.1290164 bus_stop	Ronda de Levante, 6
+37.9920549 -1.1567065 bus_stop	Carril de los Tubos
+37.9920814 -1.1265535 bus_stop	Plaza Juan XXIII
+37.9921033 -1.1062571 bus_stop	La Parra
+37.9921351 -1.1289743 tram_stop	Plaza Circular
+37.9921825 -1.1273436 bar	Gran Vía
+37.9921913 -1.1289689 tram_stop	Plaza Circular
+37.9922374 -1.1139067 bus_stop	Carrefour Atalayas
+37.9922873 -1.1289704 bus_stop	Ronda Levante, 5
+37.9923013 -1.1273573 bar	Leyendas
+37.9924192 -1.1461468 bus_stop	García Lorca II
+37.9924911 -1.1396422 bus_stop	Ronda Norte, 21
+37.9925403 -1.1296813 bus_stop	Plaza Circular, 14
+37.9925617 -1.1547394 bus_stop	Carril de los Tubos
+37.9925756 -1.1262171 bar	Café-Bar Krys
+37.9926654 -1.1586175 bus_stop	Camino de los Penchos, 88
+37.9926894 -1.1393403 bus_stop	Ronda Norte, 16
+37.9927014 -1.1042428 cafe	Confitería el Polo
+37.9927202 -1.1298222 bus_stop	Pza. Circular, 16
+37.9928817 -1.1300402 bus_stop	Plaza Circular, 14
+37.9929753 -1.1303117 bus_stop	Plaza Circular, 14
+37.9930026 -1.1280464 cafe	El Churra
+37.9930310 -1.1303247 bus_stop	Plaza Circular, 11
+37.9930528 -1.1383027 bus_stop	Sierra Espartal, 3
+37.9930655 -1.1033374 bus_stop	Iglesia
+37.9931174 -1.1300068 bar	Princesa
+37.9931627 -1.1033602 bus_stop	Iglesia
+37.9932140 -1.1435585 bus_stop	San Basilio
+37.9932624 -1.1412050 bus_stop	Renault
+37.9934462 -1.1267924 bar	Café Bar Dávila
+37.9934666 -1.1152250 bus_stop	Virgen del Rocio
+37.9934908 -1.1246247 bus_stop	Maristas Fuensanta
+37.9935516 -1.1267366 bar	El Charlatán
+37.9935600 -1.1291278 cafe	Granier
+37.9935678 -1.1518563 bus_stop	Farmacia
+37.9935936 -1.1290455 bus_stop	Morales Meseguer
+37.9935966 -1.1438184 bus_stop	Residencia San Basilio
+37.9936172 -1.1266320 bar	La Bohème
+37.9936812 -1.1517165 bus_stop	Farmacia
+37.9937135 -1.1418913 bus_stop	Escuela de Idiomas
+37.9937995 -1.1168410 bus_stop	Maderas Cano Molina
+37.9939755 -1.1246224 tram_stop	Marina Española
+37.9939876 -1.1008617 bus_stop	Bodega
+37.9940204 -1.1244871 tram_stop	Marina Española
+37.9940412 -1.1361338 bus_stop	Santa Maria de Gracia
+37.9940764 -1.1008604 bus_stop	Bodega
+37.9940874 -1.1230782 bus_stop	Marina Española
+37.9940917 -1.1378776 bus_stop	Sierra Espartal, 2
+37.9942210 -1.1437799 bus_stop	General Paralea
+37.9942540 -1.1233212 bus_stop	Marina Española
+37.9942849 -1.1269984 bar	Café Bar Anca Langel
+37.9943239 -1.1469246 bus_stop	Zaragoza
+37.9943266 -1.1304999 bus_stop	Galileo
+37.9943464 -1.1468364 bus_stop	Zaragoza
+37.9943880 -1.1543424 bus_stop	Carril Torre Molina, 79
+37.9943942 -1.1326545 tram_stop	Juan Carlos I
+37.9944255 -1.1325936 tram_stop	Juan Carlos I
+37.9944776 -1.1229242 bus_stop	Marina Española, 7
+37.9945162 -1.1425658 bus_stop	Iglesia de S. Basilio
+37.9945737 -1.1159421 bus_stop	Garcia Aranda
+37.9947232 -1.0985188 bus_stop	Puente Tocinos
+37.9947813 -1.1338610 cafe	
+37.9948659 -1.1183135 bus_stop	Rodriguez de Hita
+37.9948796 -1.0984384 bus_stop	Puente Tocinos
+37.9948818 -1.1333297 bus_stop	Barnés
+37.9949037 -1.1530335 bus_stop	Carril Torre Molina, 63
+37.9949272 -1.1376134 bus_stop	Miguel de Unamuno
+37.9949337 -1.1120786 bus_stop	Palacio Deportes
+37.9949840 -1.1596594 bus_stop	Carril de los Uñas
+37.9950022 -1.1367805 bus_stop	Hogar 3ª Edad
+37.9950487 -1.1330521 bus_stop	Barnés
+37.9953164 -1.1116360 bus_stop	Palacio Deportes
+37.9954191 -1.1195361 cafe	Cafetería Coiba
+37.9954734 -1.1233868 cafe	Lopez
+37.9955965 -1.1195308 cafe	Café Genil
+37.9956749 -1.1200775 bus_stop	Puente Genil
+37.9957040 -1.1292668 bus_stop	López Ambit
+37.9957738 -1.1397330 bus_stop	Ambulatorio Santa Maria de Gracia
+37.9957864 -1.1475241 bus_stop	García Lorca I
+37.9958178 -1.1084631 bar	Discoteca Metropol
+37.9958376 -1.0968312 bus_stop	Ermita
+37.9958422 -1.0965156 bus_stop	Ermita
+37.9958711 -1.1237338 bus_stop	Centro de Salud La Flota
+37.9959034 -1.1202162 bus_stop	Puente Genil
+37.9960057 -1.1194919 cafe	Marife III
+37.9960598 -1.1329135 bar	Finito fino
+37.9961770 -1.1308293 bus_stop	Carretera de Churra
+37.9961998 -1.1334645 pub	Viejo Candela
+37.9962777 -1.1329084 cafe	Caffé Milano
+37.9964517 -1.1310684 bus_stop	Carretera de Churra
+37.9964594 -1.1360810 bus_stop	Piscina Barnes
+37.9966882 -1.1291795 bus_stop	Virgen de la Soledad
+37.9967326 -1.1360181 bus_stop	Pabellón Principe de Asturias
+37.9967398 -1.1325827 bus_stop	Abenarabi
+37.9967500 -1.1315691 bus_stop	Abenarabi
+37.9969518 -1.1247848 cafe	Café Bar Livia
+37.9972723 -1.1292365 bus_stop	Residencia Issorm
+37.9972755 -1.1427954 bus_stop	La Ica (Par)
+37.9973178 -1.1429778 bus_stop	La Ica, 19
+37.9973218 -1.1574323 bus_stop	Carril Hondo
+37.9973815 -1.1204191 bus_stop	Polideportivo Municipal La Flota
+37.9974096 -1.1203077 bus_stop	Polideportivo Municipal La Flota
+37.9975430 -1.1289107 bus_stop	Residencia Issorm
+37.9975924 -1.1556192 bus_stop	Carril Torre Molina, 128
+37.9976019 -1.1296629 bus_stop	Caja de Ahorros
+37.9976140 -1.1295658 bus_stop	Caja de Ahorros
+37.9976703 -1.1396506 bus_stop	Gasolinera
+37.9977329 -1.1137382 bus_stop	Fermin
+37.9977972 -1.1392185 bus_stop	Avenida de los Pinos - Gasolinera
+37.9979213 -1.1363487 bus_stop	Biblioteca - Pabellón (Impar)
+37.9980058 -1.1474034 bus_stop	Duques de Lugo II
+37.9981021 -1.1258288 bus_stop	Almirante Loaysa (Navegante Juan Fernández)
+37.9982789 -1.1316608 bus_stop	Belen
+37.9983646 -1.1261098 pub	Almirante
+37.9983854 -1.1256196 bus_stop	Almirante Loaysa (Delfos)
+37.9984666 -1.1291831 bus_stop	La Palmera
+37.9985053 -1.1367431 tram_stop	Biblioteca Regional
+37.9985084 -1.1293788 bus_stop	La Palmera
+37.9985436 -1.1366662 tram_stop	Biblioteca Regional
+37.9985733 -1.1192633 bus_stop	Molino Batán
+37.9986251 -1.1455098 bus_stop	Reyes Católicos
+37.9986484 -1.1268826 tram_stop	Abenarabi
+37.9986589 -1.1612700 bus_stop	Senda de Granada
+37.9986741 -1.1317385 bus_stop	Belen
+37.9986759 -1.1267544 tram_stop	Abenarabi
+37.9986811 -1.1419599 bus_stop	Av. Los Pinos, 27
+37.9986973 -1.1270385 bus_stop	Cruce Avenida Santiago
+37.9987002 -1.1193607 bus_stop	Molino Batán
+37.9987605 -1.1265611 bus_stop	Cruce Avenida Santiago
+37.9989485 -1.1368690 bus_stop	Biblioteca-Pabellón (Par)
+37.9991297 -1.1124062 bus_stop	Rotonda Las Antenas
+37.9992323 -1.1424889 bus_stop	Avenida de los Pinos, 3
+37.9992695 -1.1224502 bus_stop	Almirante Loaysa (Aparcamurcia)
+37.9993158 -1.1455726 square	Plaza Ginés Huertas Cervantes
+37.9993480 -1.1474973 bus_stop	Duques de Lugo I
+37.9993633 -1.1455894 square	
+37.9994132 -1.1225819 bus_stop	Almirante Loaysa (Frente Aparcamurcia)
+37.9995904 -1.1586855 bus_stop	Carril de los Pollos
+37.9995910 -1.1210834 bus_stop	Avda. de Zaraiche
+37.9996000 -1.1209829 bus_stop	Avda. de Zaraiche
+37.9997179 -1.1479989 bus_stop	Duques de Lugo I
+37.9999009 -1.1263955 bus_stop	Carretera Pueblo Nuevo
+37.9999267 -1.1264639 bus_stop	Carretera Pueblo Nuevo
+38.0001438 -1.1323526 bus_stop	Oliva
+38.0001452 -1.1322508 bus_stop	Oliva
+38.0002438 -1.1373432 cafe	Jesús Espinosa Confitería & Cafetería
+38.0002621 -1.1436765 bus_stop	Carrefour Zaraiche, M. Cervantes (Impar)
+38.0004505 -1.1116046 bus_stop	Zarandona
+38.0004720 -1.1197686 bus_stop	Mahou
+38.0004906 -1.1113596 bus_stop	Zarandona
+38.0005052 -1.1196863 bus_stop	Mahou
+38.0005316 -1.1435840 bus_stop	Carrefour Zaraiche, M. Cervantes (Par)
+38.0007652 -1.1490431 square	
+38.0008064 -1.1386742 bus_stop	Juan Carlos I, nº 42
+38.0008367 -1.1134439 bus_stop	Avda. Ingeniero José Alegría, 26
+38.0008754 -1.1250147 bus_stop	El Cura
+38.0010335 -1.1135860 bus_stop	Avda. Ingeniero José Alegría, 55
+38.0010673 -1.1249662 bus_stop	El Cura
+38.0013733 -1.1450706 cafe	Las Tapas de Santiago
+38.0014314 -1.1229045 bus_stop	Los Fermines
+38.0014753 -1.1230372 bus_stop	Los Fermines
+38.0015018 -1.1284520 bus_stop	Cruce Príncipe de Asturias
+38.0016105 -1.1382807 bar	Cafetería Carmen
+38.0017185 -1.1280578 bus_stop	Cruce Príncipe de Asturias
+38.0017342 -1.1402459 bus_stop	Carrefour Zaraiche, Juan Carlos I
+38.0017501 -1.1463453 bus_stop	Avenida Real Academia de Medicina
+38.0017533 -1.1459228 bus_stop	Ranero
+38.0021572 -1.1467433 bus_stop	Paseo Villa Carmen
+38.0024507 -1.1403278 bus_stop	Carrefour Zaraiche, Juan Carlos I
+38.0026427 -1.1211266 bus_stop	Paquito
+38.0027142 -1.1206574 bus_stop	Paquito
+38.0027940 -1.1205885 bus_stop	Paquito
+38.0028457 -1.1209935 bus_stop	Paquito
+38.0029496 -1.1335015 bus_stop	Calcetin
+38.0029600 -1.1412126 tram_stop	Senda de Granada
+38.0029936 -1.1411466 tram_stop	Senda de Granada
+38.0031778 -1.1416970 bus_stop	Torre Jemeca
+38.0031957 -1.1335016 bus_stop	Calcetin
+38.0033118 -1.1148881 bus_stop	Centro de Salud Zarandona
+38.0033918 -1.1149584 bus_stop	Centro de Salud Zarandona
+38.0034117 -1.1290845 tram_stop	Príncipe de Asturias
+38.0034259 -1.1289609 tram_stop	Príncipe de Asturias
+38.0038092 -1.1473705 bus_stop	Peñalver
+38.0039044 -1.1573463 bar	La Taberna de Joven Futura
+38.0039588 -1.1567191 cafe	La Rayuela
+38.0039787 -1.1088983 pub	El Rincón de Mariano
+38.0040106 -1.1473296 bus_stop	Peñalver
+38.0040730 -1.1084572 bus_stop	El Pocero
+38.0041396 -1.1086803 bus_stop	El Pocero
+38.0042308 -1.1573303 bus_stop	Joven Futura
+38.0042758 -1.1103397 bar	Yakka
+38.0044892 -1.1423662 bus_stop	Senda de Granada (Par)
+38.0046012 -1.1153649 bus_stop	Iglesia 2
+38.0046820 -1.1152716 bus_stop	Iglesia 1
+38.0051501 -1.1184098 bus_stop	Farmacia
+38.0051886 -1.1185586 bus_stop	Farmacia
+38.0051909 -1.1437006 bus_stop	Senda de Granada (Impar)
+38.0057408 -1.1174844 bus_stop	Astrapace
+38.0058362 -1.1350087 bus_stop	Puente Alto
+38.0058665 -1.1349189 bus_stop	Puente Alto
+38.0060848 -1.1439702 bus_stop	Cajamurcia
+38.0062093 -1.1055131 bus_stop	La Gloria
+38.0062799 -1.1051765 bus_stop	La Gloria
+38.0063311 -1.1498187 bus_stop	Colegio San José
+38.0064294 -1.1497517 bus_stop	Colegio San José
+38.0068491 -1.1614689 bus_stop	Neumaticos M.
+38.0069482 -1.1614765 bus_stop	Neumaticos M.
+38.0069668 -1.1023068 bus_stop	Zamora
+38.0069914 -1.1019991 bus_stop	Zamora
+38.0072360 -1.1062267 bus_stop	Cruce de Casillas
+38.0073105 -1.1191082 bus_stop	Fermin
+38.0073157 -1.1192263 bus_stop	Fermin
+38.0073185 -1.1193309 cafe	Athenas
+38.0075536 -1.1297924 bus_stop	Plaza Bandera
+38.0075590 -1.1461025 bus_stop	Nuevos Juzgados
+38.0075785 -1.1293201 bus_stop	Plaza Bandera
+38.0076893 -1.1296259 tram_stop	Santiago y Zaraiche
+38.0076983 -1.1295072 tram_stop	Santiago y Zaraiche
+38.0077557 -1.1511242 cafe	Churrería Futura
+38.0078572 -1.1508676 bar	Bar Avenida
+38.0080010 -1.1363443 bus_stop	La Coleta
+38.0080277 -1.0981466 bus_stop	Mundo
+38.0080570 -1.1052877 bus_stop	Cruce de Casillas
+38.0080642 -1.0986425 bus_stop	El Mundo
+38.0080953 -1.1365604 bus_stop	La Coleta
+38.0081473 -1.1586501 bus_stop	Transformador
+38.0081499 -1.1512681 bus_stop	Iglesia (Par)
+38.0082072 -1.1583157 bus_stop	Transformador
+38.0082789 -1.1466055 tram_stop	Parque Empresarial
+38.0083127 -1.1465364 tram_stop	Parque Empresarial
+38.0084722 -1.1517803 bus_stop	Iglesia (Impar)
+38.0086739 -1.0959716 bus_stop	Cascales
+38.0086955 -1.0962814 bus_stop	Cascales
+38.0088848 -1.1197592 bus_stop	Calatayud
+38.0090337 -1.1196791 bus_stop	Calatayud
+38.0093334 -1.1564727 bus_stop	Farmacia
+38.0095171 -1.0944153 cafe	La cabaña
+38.0096186 -1.1338495 bus_stop	El Castellar
+38.0096268 -1.1557622 bus_stop	Farmacia
+38.0096508 -1.1339953 bus_stop	El Castellar
+38.0102123 -1.1542659 bus_stop	La Cruz
+38.0102380 -1.1321643 bus_stop	Los Brazales
+38.0103066 -1.1321684 bus_stop	Los Brazales
+38.0105596 -1.1031550 bus_stop	Puente Azarbe
+38.0106233 -1.1540245 bus_stop	Cajamurcia (Impar)
+38.0106822 -1.1034496 bus_stop	Puente Azarbe
+38.0107110 -1.1539413 bus_stop	Cajamurcia (Par)
+38.0107544 -1.1556888 bus_stop	Plaza de Abastos
+38.0108607 -1.1030585 bus_stop	Puente Azarbe

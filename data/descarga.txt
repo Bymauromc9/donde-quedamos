@@ -1,0 +1,7 @@
+Fecha de descarga: 2026-12-21 15:45 UTC
+osmnx 2.2.0
+Zona: cuadrado de 6000 m de lado centrado en 37.9839, -1.1286 (Catedral de Murcia)
+Velocidad a pie: 5.0 km/h
+murcia_pie.graph: 10485 nodos, 31756 aristas
+murcia_coche.graph: 4945 nodos, 10815 aristas
+murcia_candidatos.txt: 777 candidatos

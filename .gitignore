@@ -1,4 +1,4 @@
-# --- C++ ---
+# C++
 # Ficheros objeto y dependencias generadas al compilar
 *.o
 *.d
@@ -10,16 +10,22 @@
 build/
 bin/
 
-# --- Python ---
+# Python 
 __pycache__/
 *.py[cod]
 .venv/
 venv/
 .ipynb_checkpoints/
 
-# --- Editores y sistema ---
+# Editores y sistema 
 .vscode/
 .idea/
 *.swp
 *~
 .DS_Store
+
+# Caché de descargas de osmnx
+cache/
+
+# --- Ejecutables del proyecto ---
+pruebas
