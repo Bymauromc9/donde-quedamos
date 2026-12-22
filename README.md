@@ -51,13 +51,22 @@ k
 latitud longitud tipo nombre         (k líneas, una por sitio)
 ```
 
-Como OpenStreetMap cambia con el tiempo, los datos usados están incluidos en el repositorio para obtener siempre los mismos resultados. Para volver a descargarlos:
+Como OpenStreetMap cambia con el tiempo, los datos usados están incluidos en el repositorio para obtener siempre los mismos resultados. No hace falta descargarlos para usar el programa. Para volver a hacerlo hay que instalar las librerías de Python (hace falta Python 3.12 o superior):
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 make descargar
+```
+
+En Windows (PowerShell), con el entorno activado:
+
+```powershell
+py -m venv .venv
+.venv\Scripts\activate
+python -m pip install -r requirements.txt
+python scripts/descargar_datos.py
 ```
 
 ## Compilar y probar
@@ -71,6 +80,8 @@ make clean    # borra lo compilado
 ```
 
 Funciona igual en Linux y en Windows. En Windows los programas se llaman `quedamos.exe`, `pruebas.exe` y `experimentos.exe`, y se ejecutan con `.\quedamos.exe`. Se puede compilar en los dos sistemas en la misma carpeta sin que se mezclen los ficheros.
+
+En Windows hace falta MinGW (por ejemplo con MSYS2). Si `make` no existe, se usa `mingw32-make`. Si las tildes salen mal en la consola, se arregla ejecutando antes `chcp 65001`.
 
 ## Uso
 
@@ -96,7 +107,7 @@ También se puede usar desde el navegador, eligiendo a los amigos con clics en e
 
 ```bash
 make            # hace falta tener compilado quedamos
-make web        # o: python3 scripts/servidor.py
+make web        # o: python3 scripts/servidor.py (en Windows: py scripts/servidor.py)
 ```
 
 y se abre `http://localhost:8000`. Cada clic dentro del recuadro (la zona descargada) añade un amigo; en la lista de la izquierda se elige si va a pie o en coche y se puede quitar. Con "Buscar sitio" el servidor ejecuta `./quedamos` con esos amigos y los tipos marcados, y la página enseña la salida del programa y el mapa del resultado. El servidor solo usa la librería estándar de Python y solo acepta conexiones desde el propio ordenador.
@@ -104,9 +115,11 @@ y se abre `http://localhost:8000`. Cada clic dentro del recuadro (la zona descar
 ## Experimentos
 
 ```bash
-./experimentos                          # unos 35 segundos
-.venv/bin/python scripts/graficas.py    # gráficas a partir de los CSV
+./experimentos                 # unos 35 segundos
+python scripts/graficas.py     # gráficas a partir de los CSV
 ```
+
+Para las gráficas hay que tener activado el entorno de Python con las librerías instaladas (ver el apartado Datos).
 
 Los resultados se guardan en `resultados/` (un CSV y una gráfica por experimento, y la salida por pantalla en `salida.txt`). Los grupos de amigos se generan al azar con una semilla fija, así que cada ejecución da los mismos grupos. Cada amigo sale de un punto al azar a menos de unos 2 km de la Catedral.
 
