@@ -41,7 +41,7 @@ def descargar_red(tipo_red):
     ningún candidato se queda aislado.
     """
     G = ox.graph_from_point(CENTRO, dist=DISTANCIA, dist_type="bbox",
-                            network_type=tipo_red)
+                            network_type=tipo_red, simplify=False)
     return ox.truncate.largest_component(G, strongly=True)
 
 

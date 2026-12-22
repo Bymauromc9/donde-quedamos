@@ -40,14 +40,16 @@ void dijkstra(const Grafo& G, int s, vector<double>& D, vector<int>& P) {
     }
 }
 
-// Los pares se guardan en un montículo de mínimos, entonces el nodo más
-// cercano se saca sin recorrer todo D. Cuando D[w] mejora se mete otro par;
-// los pares antiguos se descartan al sacarlos porque el nodo ya está visitado
+// Igual que el metodo anterior, pero los nodos pendientes se guardan en un montículo
+// como pares (tiempo, nodo), así el más cercano está siempre arriba.
+// Cuando D[w] mejora se mete un par nuevo para w y el antiguo se queda dentro;
+// al sacarlo después se ignora porque w ya está visitado
 void dijkstraMonticulo(const Grafo& G, int s, vector<double>& D, vector<int>& P) {
     int n = G.numNodos();
     vector<bool> T;
     inicializar(n, s, D, P, T);
 
+    // Montículo de mínimos: con greater saca primero el par de menor tiempo
     priority_queue<pair<double, int>, vector<pair<double, int>>,
                    greater<pair<double, int>>> monticulo;
     monticulo.push(make_pair(0.0, s));

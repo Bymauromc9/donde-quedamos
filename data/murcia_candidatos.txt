@@ -286,7 +286,7 @@
 37.9844121 -1.1270889 cafe	Río
 37.9844251 -1.1337318 bus_stop	San Pedro
 37.9845306 -1.1347260 square	Plaza de San Julián
-37.9845462 -1.1507952 bus_stop	Carril de los ChornosF
+37.9845462 -1.1507952 bus_stop	Carril de los Chornos
 37.9845523 -1.1465318 bus_stop	Herrería
 37.9846050 -1.1394221 square	Plaza Sardinero Ángel García Bañón
 37.9846433 -1.1331302 square	Plaza de las Flores

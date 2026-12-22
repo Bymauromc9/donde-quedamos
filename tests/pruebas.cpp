@@ -2,14 +2,26 @@
 #include <iostream>
 #include "../src/grafo.h"
 #include "../src/dijkstra.h"
+#include "../src/quedamos.h"
 
 // Grafo de ejemplo de 7 nodos. Resultado esperado desde el nodo 1:
 //   Nodo: 1  2  3   4  5  6  7
 //   D:    0  1  12  5  4  5  2
 //   P:    1  1  5   7  7  7  2
 void pruebaEjemplo() {
-    Grafo G;
-    assert(G.leer("data/ejemplo_dijkstra.graph"));
+    Grafo G(7);
+    G.insertarArista(1, 2, 1);
+    G.insertarArista(1, 7, 4);
+    G.insertarArista(2, 4, 8);
+    G.insertarArista(2, 7, 1);
+    G.insertarArista(3, 1, 2);
+    G.insertarArista(3, 7, 1);
+    G.insertarArista(4, 6, 1);
+    G.insertarArista(5, 3, 8);
+    G.insertarArista(6, 5, 2);
+    G.insertarArista(7, 4, 3);
+    G.insertarArista(7, 5, 2);
+    G.insertarArista(7, 6, 3);
     assert(G.numNodos() == 7);
     assert(G.numAristas() == 12);
 
@@ -31,7 +43,8 @@ void pruebaEjemplo() {
     }
 
     vector<int> ruta = recuperarCamino(P, 3);
-    assert((ruta == vector<int>{1, 2, 7, 5, 3}));
+    vector<int> rutaEsperada = {1, 2, 7, 5, 3};
+    assert(ruta == rutaEsperada);
 }
 
 // Desde el nodo 1 no se puede llegar al 3
@@ -61,7 +74,32 @@ void pruebaMismosTiempos(const string& fichero) {
     }
 }
 
+// Dos amigos y dos sitios (en los cruces 1 y 2):
+//   sitio A: los dos tardan 10        -> máximo 10, suma 20
+//   sitio B: uno tarda 2 y el otro 15 -> máximo 15, suma 17
+// El criterio justo elige A y el eficiente elige B
+// El amigo 1 va a pie y el amigo 2 en coche, así que cada uno mira el cruce
+// del sitio en su grafo
+void pruebaElegirSitio() {
+    vector<Amigo> amigos(2);
+    amigos[0].modo = PIE;
+    amigos[1].modo = COCHE;
+    vector<Sitio> sitios(2);
+    sitios[0].nodo[PIE] = 1;
+    sitios[0].nodo[COCHE] = 1;
+    sitios[1].nodo[PIE] = 2;
+    sitios[1].nodo[COCHE] = 2;
+    vector<vector<double>> tiempos = {{0, 10, 2}, {0, 10, 15}};
+    assert(elegirSitio(sitios, amigos, tiempos, true) == 0);
+    assert(elegirSitio(sitios, amigos, tiempos, false) == 1);
+
+    double maximo, suma;
+    tiemposSitio(sitios[1], amigos, tiempos, maximo, suma);
+    assert(maximo == 15 && suma == 17);
+}
+
 int main() {
+    pruebaElegirSitio();
     pruebaEjemplo();
     pruebaNoAlcanzable();
     pruebaMismosTiempos("data/murcia_pie.graph");
