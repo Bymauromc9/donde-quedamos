@@ -12,6 +12,11 @@ const int COCHE = 1;
 const int NUM_MODOS = 2;
 const string NOMBRE_MODO[NUM_MODOS] = {"pie", "coche"};
 
+// Ficheros de datos: un grafo por cada modo y los sitios
+const string FICHERO_GRAFO[NUM_MODOS] = {"data/murcia_pie.graph",
+                                         "data/murcia_coche.graph"};
+const string FICHERO_SITIOS = "data/murcia_candidatos.txt";
+
 struct Amigo {
     double lat;
     double lon;
@@ -27,6 +32,13 @@ struct Sitio {
     int nodo[NUM_MODOS];   // cruce más cercano en cada grafo (-1 si no se ha cargado)
 };
 
+// Otro sitio bueno con el mismo criterio, con sus tiempos en minutos
+struct Opcion {
+    Sitio sitio;
+    double maximo;
+    double suma;
+};
+
 // Sitio elegido con un criterio, la ruta de cada amigo hasta él y lo que tarda
 struct Plan {
     string criterio;                // "justo" o "eficiente"
@@ -35,6 +47,7 @@ struct Plan {
     vector<double> minutos;         // minutos[i]: lo que tarda el amigo i
     double maximo;                  // minutos del amigo que más tarda
     double suma;                    // suma de los minutos de todos
+    vector<Opcion> otras;           // siguientes mejores sitios, de mejor a peor
 };
 
 // Distancia en metros entre dos puntos de la Tierra (fórmula del haversine)
@@ -49,6 +62,11 @@ int nodoMasCercano(const Grafo& G, double lat, double lon);
 bool leerSitios(const string& fichero, const string& tipos,
                 const vector<Grafo>& grafos, vector<Sitio>& sitios);
 
+// Ejecuta Dijkstra desde el cruce más cercano a cada amigo, en el grafo de su
+// modo. tiempos[i] y padres[i] son los vectores D y P del amigo i
+void calcularTiempos(const vector<Grafo>& grafos, const vector<Amigo>& amigos,
+                     vector<vector<double>>& tiempos, vector<vector<int>>& padres);
+
 // Tiempo del amigo que más tarda y suma de los tiempos para ir a un sitio.
 void tiemposSitio(const Sitio& sitio, const vector<Amigo>& amigos,
                   const vector<vector<double>>& tiempos,
@@ -59,5 +77,10 @@ void tiemposSitio(const Sitio& sitio, const vector<Amigo>& amigos,
 //justo = false: el sitio con menor suma de tiempos
 int elegirSitio(const vector<Sitio>& sitios, const vector<Amigo>& amigos,
                 const vector<vector<double>>& tiempos, bool justo);
+
+// Posiciones de los cantidad mejores sitios con un criterio, de mejor a peor
+vector<int> mejoresSitios(const vector<Sitio>& sitios, const vector<Amigo>& amigos,
+                          const vector<vector<double>>& tiempos, bool justo,
+                          int cantidad);
 
 #endif

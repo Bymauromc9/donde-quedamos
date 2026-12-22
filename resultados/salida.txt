@@ -1,0 +1,28 @@
+Experimento 1: Dijkstra normal y con montículo
+  pie, radio 500 m: 2421 nodos, normal 10.4 ms, montículo 0.16 ms
+  pie, radio 1000 m: 7732 nodos, normal 107.7 ms, montículo 0.62 ms
+  pie, radio 1500 m: 14261 nodos, normal 369.8 ms, montículo 1.24 ms
+  pie, radio 2000 m: 19673 nodos, normal 706.8 ms, montículo 1.77 ms
+  pie, radio 2500 m: 24727 nodos, normal 1122.2 ms, montículo 2.27 ms
+  pie, radio 3000 m: 29514 nodos, normal 1626.2 ms, montículo 2.69 ms
+  pie, radio 5000 m: 32269 nodos, normal 1954.8 ms, montículo 2.96 ms
+  coche, radio 500 m: 1029 nodos, normal 1.8 ms, montículo 0.02 ms
+  coche, radio 1000 m: 3991 nodos, normal 28.2 ms, montículo 0.21 ms
+  coche, radio 1500 m: 7845 nodos, normal 110.5 ms, montículo 0.51 ms
+  coche, radio 2000 m: 11782 nodos, normal 253.0 ms, montículo 0.83 ms
+  coche, radio 2500 m: 15565 nodos, normal 446.2 ms, montículo 1.18 ms
+  coche, radio 3000 m: 19302 nodos, normal 688.7 ms, montículo 1.53 ms
+  coche, radio 5000 m: 21518 nodos, normal 859.3 ms, montículo 1.75 ms
+
+Experimento 2: criterio justo y eficiente (100 grupos a pie)
+  2 amigos: mismo sitio en el 13.0% de los grupos. El que más tarda: 17.0 min (justo) y 25.3 min (eficiente). Suma: 33.1 min (justo) y 32.5 min (eficiente)
+  3 amigos: mismo sitio en el 2.0% de los grupos. El que más tarda: 21.6 min (justo) y 29.1 min (eficiente). Suma: 57.8 min (justo) y 51.4 min (eficiente)
+  5 amigos: mismo sitio en el 1.0% de los grupos. El que más tarda: 26.6 min (justo) y 33.6 min (eficiente). Suma: 106.9 min (justo) y 95.6 min (eficiente)
+  8 amigos: mismo sitio en el 4.0% de los grupos. El que más tarda: 29.0 min (justo) y 34.9 min (eficiente). Suma: 171.2 min (justo) y 159.1 min (eficiente)
+
+Experimento 3: a pie, en coche y mixto (100 grupos de 3 amigos)
+  pie: el que más tarda 21.2 min (justo). Suma 48.8 min (eficiente). Mismo sitio en el 0.0%
+  coche: el que más tarda 3.0 min (justo). Suma 6.9 min (eficiente). Mismo sitio en el 6.0%
+  mixto: el que más tarda 15.7 min (justo). Suma 32.4 min (eficiente). Mismo sitio en el 7.0%
+
+Resultados guardados en la carpeta resultados

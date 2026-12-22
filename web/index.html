@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>¿Dónde quedamos?</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>
+html, body { height: 100%; margin: 0; font: 14px sans-serif; }
+#pagina { display: flex; height: 100%; }
+#lateral { width: 360px; padding: 12px 16px; overflow-y: auto; background: #f2f2f2; box-sizing: border-box; }
+#principal { flex: 1; position: relative; }
+#seleccion, #resultado { position: absolute; width: 100%; height: 100%; border: 0; }
+.amigo { display: flex; align-items: center; gap: 8px; margin: 6px 0; }
+.color { width: 14px; height: 14px; border-radius: 50%; border: 1px solid #333; }
+.tipo { display: block; margin: 3px 0; }
+button { padding: 7px 12px; margin: 4px 6px 4px 0; cursor: pointer; }
+#mensaje.error { color: #b00000; }
+pre { white-space: pre-wrap; font-size: 12px; background: white; padding: 8px; border: 1px solid #ccc; }
+</style>
+</head>
+<body>
+<div id="pagina">
+  <div id="lateral">
+    <h2>¿Dónde quedamos?</h2>
+    <p>Haz clic en el mapa, dentro del recuadro, para añadir a cada amigo.</p>
+    <div id="lista"></div>
+    <h3>Tipos de sitio</h3>
+    <div id="tipos"></div>
+    <p>
+      <button id="buscar" onclick="buscar()">Buscar sitio</button>
+      <button id="volver" onclick="volver()" hidden>Volver a elegir</button>
+    </p>
+    <p id="mensaje"></p>
+    <pre id="salida" hidden></pre>
+  </div>
+  <div id="principal">
+    <div id="seleccion"></div>
+    <iframe id="resultado" hidden></iframe>
+  </div>
+</div>
+
+<script>
+// Los mismos colores que usa ./quedamos en el mapa del resultado
+var COLORES = ["red", "blue", "lime", "magenta", "orange", "cyan", "yellow", "black"];
+
+var TIPOS = [["bar", "Bares"], ["cafe", "Cafeterías"], ["pub", "Pubs"],
+             ["square", "Plazas"], ["bus_stop", "Paradas de autobús"],
+             ["tram_stop", "Paradas de tranvía"]];
+
+// Zona descargada: cuadrado de 6 km de lado centrado en la Catedral
+var ZONA = L.latLngBounds([37.9839 - 0.02695, -1.1286 - 0.03419],
+                          [37.9839 + 0.02695, -1.1286 + 0.03419]);
+
+var amigos = [];   // cada amigo: {lat, lon, modo, punto}
+
+// Mapa para elegir a los amigos
+var mapa = L.map("seleccion");
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+            {maxZoom: 19, attribution: "&copy; OpenStreetMap"}).addTo(mapa);
+L.rectangle(ZONA, {color: "#333", weight: 2, fill: false, dashArray: "6"}).addTo(mapa);
+mapa.fitBounds(ZONA);
+
+// Un clic en el mapa añade un amigo que va a pie
+mapa.on("click", function (evento) {
+  if (!ZONA.contains(evento.latlng)) {
+    mostrarMensaje("Ese punto está fuera de la zona de Murcia que se ha descargado", true);
+    return;
+  }
+  var amigo = {lat: evento.latlng.lat, lon: evento.latlng.lng, modo: "pie"};
+  amigo.punto = L.circleMarker(evento.latlng, {radius: 9, fillOpacity: 1}).addTo(mapa);
+  amigos.push(amigo);
+  mostrarMensaje("", false);
+  dibujarLista();
+});
+
+// Casillas de los tipos de sitio (bares, cafeterías y pubs marcados al principio)
+var html = "";
+for (var t = 0; t < TIPOS.length; t++) {
+  var marcado = t < 3 ? " checked" : "";
+  html += '<label class="tipo"><input type="checkbox" value="' + TIPOS[t][0] + '"' +
+          marcado + "> " + TIPOS[t][1] + "</label>";
+}
+document.getElementById("tipos").innerHTML = html;
+
+// Vuelve a escribir la lista de amigos y pone a cada punto su color y su número
+function dibujarLista() {
+  var html = "";
+  for (var i = 0; i < amigos.length; i++) {
+    var color = COLORES[i % COLORES.length];
+    amigos[i].punto.setStyle({color: color});
+    amigos[i].punto.unbindTooltip();
+    amigos[i].punto.bindTooltip("Amigo " + (i + 1) + " (" + amigos[i].modo + ")",
+                                {permanent: true});
+    var pie = amigos[i].modo == "pie" ? " selected" : "";
+    var coche = amigos[i].modo == "coche" ? " selected" : "";
+    html += '<div class="amigo"><span class="color" style="background:' + color + '"></span>' +
+            "Amigo " + (i + 1) +
+            ' <select onchange="cambiarModo(' + i + ', this.value)">' +
+            '<option value="pie"' + pie + ">a pie</option>" +
+            '<option value="coche"' + coche + ">en coche</option></select>" +
+            ' <button onclick="quitarAmigo(' + i + ')">Quitar</button></div>';
+  }
+  if (amigos.length == 0) {
+    html = "<p><i>Todavía no hay amigos.</i></p>";
+  }
+  document.getElementById("lista").innerHTML = html;
+}
+
+function cambiarModo(i, modo) {
+  amigos[i].modo = modo;
+  dibujarLista();
+}
+
+function quitarAmigo(i) {
+  mapa.removeLayer(amigos[i].punto);
+  amigos.splice(i, 1);
+  dibujarLista();
+}
+
+function mostrarMensaje(texto, esError) {
+  var mensaje = document.getElementById("mensaje");
+  mensaje.textContent = texto;
+  mensaje.className = esError ? "error" : "";
+}
+
+// Pide al servidor que ejecute ./quedamos y enseña el resultado y el mapa
+function buscar() {
+  if (amigos.length < 2) {
+    mostrarMensaje("Añade al menos dos amigos", true);
+    return;
+  }
+  var tipos = [];
+  var casillas = document.querySelectorAll("#tipos input");
+  for (var t = 0; t < casillas.length; t++) {
+    if (casillas[t].checked) {
+      tipos.push(casillas[t].value);
+    }
+  }
+  if (tipos.length == 0) {
+    mostrarMensaje("Elige al menos un tipo de sitio", true);
+    return;
+  }
+
+  // Formato de los amigos: "lat,lon,modo;lat,lon,modo;..."
+  var texto = [];
+  for (var i = 0; i < amigos.length; i++) {
+    texto.push(amigos[i].lat.toFixed(5) + "," + amigos[i].lon.toFixed(5) + "," + amigos[i].modo);
+  }
+  var direccion = "/buscar?amigos=" + encodeURIComponent(texto.join(";")) +
+                  "&tipos=" + encodeURIComponent(tipos.join(","));
+
+  mostrarMensaje("Buscando...", false);
+  document.getElementById("buscar").disabled = true;
+  fetch(direccion)
+    .then(function (respuesta) { return respuesta.json(); })
+    .then(function (datos) {
+      document.getElementById("buscar").disabled = false;
+      if (datos.error) {
+        mostrarMensaje(datos.error, true);
+        return;
+      }
+      mostrarMensaje("", false);
+      var salida = document.getElementById("salida");
+      salida.textContent = datos.salida;
+      salida.hidden = false;
+      // Se añade la hora para que el navegador no enseñe el mapa anterior
+      document.getElementById("resultado").src = "/mapa.html?hora=" + Date.now();
+      document.getElementById("resultado").hidden = false;
+      document.getElementById("seleccion").hidden = true;
+      document.getElementById("buscar").hidden = true;
+      document.getElementById("volver").hidden = false;
+    })
+    .catch(function () {
+      document.getElementById("buscar").disabled = false;
+      mostrarMensaje("No se puede conectar con el servidor (python3 scripts/servidor.py)", true);
+    });
+}
+
+// Vuelve al mapa de selección con los mismos amigos
+function volver() {
+  document.getElementById("resultado").hidden = true;
+  document.getElementById("seleccion").hidden = false;
+  document.getElementById("buscar").hidden = false;
+  document.getElementById("volver").hidden = true;
+  mapa.invalidateSize();
+}
+
+dibujarLista();
+</script>
+</body>
+</html>

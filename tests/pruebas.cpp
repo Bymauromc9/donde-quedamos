@@ -96,6 +96,11 @@ void pruebaElegirSitio() {
     double maximo, suma;
     tiemposSitio(sitios[1], amigos, tiempos, maximo, suma);
     assert(maximo == 15 && suma == 17);
+
+    // Hay solo dos sitios, así que aunque se pidan 5 salen 2, de mejor a peor
+    vector<int> mejores = mejoresSitios(sitios, amigos, tiempos, false, 5);
+    vector<int> mejoresEsperados = {1, 0};
+    assert(mejores == mejoresEsperados);
 }
 
 int main() {

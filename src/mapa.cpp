@@ -126,7 +126,7 @@ static void escribirCalles(ofstream& f, const vector<Grafo>& grafos, const Zona&
 }
 
 // Dibuja en el mapa la ruta de cada amigo, su punto de salida con lo que
-// tarda y el sitio elegido
+// tarda, el sitio elegido y las otras opciones
 static void escribirPlan(ofstream& f, int p, const vector<Grafo>& grafos,
                          const vector<Amigo>& amigos, const Plan& plan) {
     f << setprecision(6) << "var mapa" << p << " = crearMapa('mapa" << p << "');\n";
@@ -151,6 +151,17 @@ static void escribirPlan(ofstream& f, int p, const vector<Grafo>& grafos,
       << "]).addTo(mapa" << p << ").bindTooltip('<b>" << escapar(plan.sitio.nombre)
       << "</b> (" << escapar(plan.sitio.tipo)
       << ")', {permanent: true, direction: 'top', offset: [0, -40]});\n";
+
+    // Las otras opciones son puntos blancos; su nombre sale al pasar el ratón
+    for (size_t k = 0; k < plan.otras.size(); k++) {
+        const Opcion& opcion = plan.otras[k];
+        f << "L.circleMarker([" << opcion.sitio.lat << ", " << opcion.sitio.lon
+          << "], {color: 'black', fillColor: 'white', radius: 7, fillOpacity: 1})"
+          << ".addTo(mapa" << p << ").bindTooltip('" << k + 2 << ". "
+          << escapar(opcion.sitio.nombre) << " (" << escapar(opcion.sitio.tipo)
+          << "): el que más tarda " << setprecision(1) << opcion.maximo
+          << " min. Suma: " << opcion.suma << setprecision(6) << " min');\n";
+    }
 }
 
 bool escribirMapa(const string& fichero, const vector<Grafo>& grafos,

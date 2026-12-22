@@ -9,10 +9,8 @@
 #include "mapa.h"
 using namespace std;
 
-const string FICHERO_GRAFO[NUM_MODOS] = {"data/murcia_pie.graph",
-                                         "data/murcia_coche.graph"};
-const string FICHERO_SITIOS = "data/murcia_candidatos.txt";
 const string FICHERO_MAPA = "mapa.html";
+const int NUM_OPCIONES = 3;   // sitios que se muestran con cada criterio
 
 void mostrarUso() {
     cout << "Uso: ./quedamos lat1 lon1 modo1 lat2 lon2 modo2 ... "
@@ -43,7 +41,17 @@ void mostrarPlan(const string& titulo, const Plan& plan, const vector<Amigo>& am
              << plan.minutos[i] << " min" << endl;
     }
     cout << "  El que más tarda: " << plan.maximo << " min. Suma: " << plan.suma
-         << " min" << endl << endl;
+         << " min" << endl;
+    if (!plan.otras.empty()) {
+        cout << "  Otras opciones:" << endl;
+        for (size_t k = 0; k < plan.otras.size(); k++) {
+            const Opcion& opcion = plan.otras[k];
+            cout << "    " << k + 2 << ". " << opcion.sitio.nombre << " ("
+                 << opcion.sitio.tipo << "): el que más tarda " << opcion.maximo
+                 << " min. Suma: " << opcion.suma << " min" << endl;
+        }
+    }
+    cout << endl;
 }
 
 int main(int argc, char* argv[]) {
@@ -99,21 +107,18 @@ int main(int argc, char* argv[]) {
 
     // Dijkstra desde el cruce más cercano a cada amigo, en el grafo de su modo
     int numAmigos = amigos.size();
-    vector<vector<double>> tiempos(numAmigos);
-    vector<vector<int>> padres(numAmigos);
-    for (int a = 0; a < numAmigos; a++) {
-        const Grafo& G = grafos[amigos[a].modo];
-        int origen = nodoMasCercano(G, amigos[a].lat, amigos[a].lon);
-        dijkstraMonticulo(G, origen, tiempos[a], padres[a]);
-    }
+    vector<vector<double>> tiempos;
+    vector<vector<int>> padres;
+    calcularTiempos(grafos, amigos, tiempos, padres);
 
-    // Sitio elegido con cada criterio, con la ruta y los minutos de cada amigo
+    // Sitio elegido con cada criterio, con la ruta y los minutos de cada amigo,
+    // y los siguientes mejores sitios
     vector<Plan> planes(2);
     planes[0].criterio = "justo";
     planes[1].criterio = "eficiente";
     for (int p = 0; p < 2; p++) {
-        int elegido = elegirSitio(sitios, amigos, tiempos, p == 0);
-        planes[p].sitio = sitios[elegido];
+        vector<int> mejores = mejoresSitios(sitios, amigos, tiempos, p == 0, NUM_OPCIONES);
+        planes[p].sitio = sitios[mejores[0]];
         for (int a = 0; a < numAmigos; a++) {
             int nodo = planes[p].sitio.nodo[amigos[a].modo];
             planes[p].rutas.push_back(recuperarCamino(padres[a], nodo));
@@ -123,6 +128,15 @@ int main(int argc, char* argv[]) {
         tiemposSitio(planes[p].sitio, amigos, tiempos, maximo, suma);
         planes[p].maximo = maximo / 60;
         planes[p].suma = suma / 60;
+
+        for (size_t k = 1; k < mejores.size(); k++) {
+            Opcion opcion;
+            opcion.sitio = sitios[mejores[k]];
+            tiemposSitio(opcion.sitio, amigos, tiempos, maximo, suma);
+            opcion.maximo = maximo / 60;
+            opcion.suma = suma / 60;
+            planes[p].otras.push_back(opcion);
+        }
     }
 
     cout << fixed << setprecision(1);

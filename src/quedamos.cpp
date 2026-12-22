@@ -1,5 +1,6 @@
 #include "quedamos.h"
 #include "dijkstra.h"
+#include <algorithm>
 #include <cmath>
 #include <fstream>
 #include <iostream>
@@ -82,6 +83,17 @@ bool leerSitios(const string& fichero, const string& tipos,
     return true;
 }
 
+void calcularTiempos(const vector<Grafo>& grafos, const vector<Amigo>& amigos,
+                     vector<vector<double>>& tiempos, vector<vector<int>>& padres) {
+    tiempos.assign(amigos.size(), vector<double>());
+    padres.assign(amigos.size(), vector<int>());
+    for (size_t i = 0; i < amigos.size(); i++) {
+        const Grafo& G = grafos[amigos[i].modo];
+        int origen = nodoMasCercano(G, amigos[i].lat, amigos[i].lon);
+        dijkstraMonticulo(G, origen, tiempos[i], padres[i]);
+    }
+}
+
 void tiemposSitio(const Sitio& sitio, const vector<Amigo>& amigos,
                   const vector<vector<double>>& tiempos,
                   double& maximo, double& suma) {
@@ -98,22 +110,30 @@ void tiemposSitio(const Sitio& sitio, const vector<Amigo>& amigos,
 
 int elegirSitio(const vector<Sitio>& sitios, const vector<Amigo>& amigos,
                 const vector<vector<double>>& tiempos, bool justo) {
-    int mejor = -1;
-    double mejorValor = INFINITO;
+    return mejoresSitios(sitios, amigos, tiempos, justo, 1)[0];
+}
+
+// Se calcula el valor de cada sitio con el criterio (el máximo o la suma),
+// se ordenan los pares (valor, posición) de menor a mayor y se cogen los primeros
+vector<int> mejoresSitios(const vector<Sitio>& sitios, const vector<Amigo>& amigos,
+                          const vector<vector<double>>& tiempos, bool justo,
+                          int cantidad) {
+    vector<pair<double, int>> valores;
     for (size_t c = 0; c < sitios.size(); c++) {
         double maximo, suma;
         tiemposSitio(sitios[c], amigos, tiempos, maximo, suma);
-        double valor;
         if (justo) {
-            valor = maximo;
+            valores.push_back(make_pair(maximo, c));
         }
         else {
-            valor = suma;
-        }
-        if (valor < mejorValor) {
-            mejorValor = valor;
-            mejor = c;
+            valores.push_back(make_pair(suma, c));
         }
     }
-    return mejor;
+    sort(valores.begin(), valores.end());
+
+    vector<int> mejores;
+    for (int k = 0; k < cantidad && k < (int) valores.size(); k++) {
+        mejores.push_back(valores[k].second);
+    }
+    return mejores;
 }
